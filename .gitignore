@@ -1,0 +1,26 @@
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.*
+
+# Spring Boot
+backend/target/
+backend/.settings/
+backend/.classpath
+backend/.project
+backend/.env
+backend/.env.*
+
+# Java
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
